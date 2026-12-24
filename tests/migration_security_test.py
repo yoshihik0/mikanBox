@@ -2,7 +2,7 @@ from pathlib import Path
 import subprocess, tempfile, shutil, json, socket, time, urllib.request, urllib.error
 
 project = Path(__file__).resolve().parents[1]
-repo = project if (project/'mikanBox/lib/device-auth.php').exists() else project.parent/'mikanBox-sqlite'
+repo = project if (project/'mikanBox/views/device-accounts.php').exists() else project.parent/'mikanBox-sqlite'
 with tempfile.TemporaryDirectory(prefix='mikanbox-migration-security-') as temp:
     site = Path(temp)
     for filename in subprocess.check_output(['git','ls-files'], cwd=repo, text=True).splitlines():

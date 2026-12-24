@@ -62,7 +62,7 @@ If you run it on your own computer and just upload a static site, flat or this e
 | Requirements | PHP 8.0+ + SQLite3 extension (standard on most hosting providers) | PHP 8.0+ only |
 | Approval workflow & preview share URL | ○ | − |
 | Revision history & restore to a previous version | ○ | − |
-| Sign-in | Registered devices (no password) | Password |
+| Sign-in | Registered devices (no password) | Password (default) or registered devices |
 | Keyword search box in the admin panel | ○ | − |
 
 > [!TIP]
